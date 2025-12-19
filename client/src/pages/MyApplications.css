@@ -1,0 +1,132 @@
+.my-applications-page {
+  padding: 40px 0;
+  min-height: 100vh;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.page-header h1 {
+  font-size: 42px;
+  font-weight: 800;
+  color: var(--dark-color);
+  margin-bottom: 10px;
+}
+
+.page-header p {
+  color: var(--gray-color);
+  font-size: 18px;
+}
+
+.no-applications {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.no-applications h3 {
+  font-size: 28px;
+  color: var(--dark-color);
+  margin-bottom: 15px;
+}
+
+.no-applications p {
+  color: var(--gray-color);
+  margin-bottom: 25px;
+}
+
+.applications-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.application-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.application-pet-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.application-pet-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.application-content {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.application-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.application-header h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--dark-color);
+}
+
+.application-pet-info {
+  display: flex;
+  gap: 8px;
+  color: var(--gray-color);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.application-details {
+  flex: 1;
+  margin-bottom: 20px;
+}
+
+.detail-row {
+  margin-bottom: 15px;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: var(--dark-color);
+  display: block;
+  margin-bottom: 5px;
+}
+
+.detail-value {
+  color: var(--gray-color);
+}
+
+.detail-text {
+  color: var(--gray-color);
+  line-height: 1.6;
+  margin: 5px 0 0 0;
+}
+
+.admin-notes {
+  padding: 15px;
+  background-color: var(--light-color);
+  border-radius: var(--border-radius);
+  margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+  .page-header h1 {
+    font-size: 32px;
+  }
+
+  .applications-grid {
+    grid-template-columns: 1fr;
+  }
+}

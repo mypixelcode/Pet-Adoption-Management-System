@@ -1,0 +1,170 @@
+.admin-applications-page {
+  padding: 40px 0;
+  min-height: 100vh;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-buttons .btn {
+  padding: 8px 20px;
+}
+
+.no-applications {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: var(--white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+}
+
+.applications-table-container {
+  background-color: var(--white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  overflow-x: auto;
+}
+
+.applications-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.applications-table thead {
+  background-color: var(--light-color);
+}
+
+.applications-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--dark-color);
+  border-bottom: 2px solid var(--gray-color);
+}
+
+.applications-table td {
+  padding: 15px;
+  border-bottom: 1px solid var(--light-color);
+}
+
+.pet-info-cell {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.pet-name {
+  font-weight: 600;
+  color: var(--dark-color);
+}
+
+.pet-details-small {
+  font-size: 13px;
+  color: var(--gray-color);
+}
+
+.phone-small {
+  font-size: 13px;
+  color: var(--gray-color);
+  margin-top: 3px;
+}
+
+.btn-view {
+  background-color: var(--secondary-color);
+}
+
+.btn-view:hover {
+  background-color: #45b8b0;
+}
+
+.modal-content.large {
+  max-width: 900px;
+}
+
+.application-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.details-section {
+  background-color: var(--light-color);
+  padding: 20px;
+  border-radius: var(--border-radius);
+}
+
+.details-section.full-width {
+  grid-column: 1 / -1;
+}
+
+.details-section h3 {
+  font-size: 18px;
+  color: var(--dark-color);
+  margin-bottom: 15px;
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 10px;
+}
+
+.detail-item {
+  margin-bottom: 15px;
+}
+
+.detail-item .label {
+  font-weight: 600;
+  color: var(--dark-color);
+  display: block;
+  margin-bottom: 5px;
+}
+
+.detail-text {
+  color: var(--gray-color);
+  line-height: 1.6;
+  margin: 5px 0 0 0;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin: 30px 0 20px;
+}
+
+.modal-actions .btn {
+  min-width: 150px;
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .filter-buttons {
+    width: 100%;
+  }
+
+  .filter-buttons .btn {
+    flex: 1;
+    min-width: 80px;
+  }
+
+  .applications-table {
+    font-size: 14px;
+  }
+
+  .application-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+
+  .modal-actions .btn {
+    width: 100%;
+  }
+}
